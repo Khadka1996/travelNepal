@@ -1,0 +1,513 @@
+[
+  {
+    "id": 1,
+    "title": "E-Commerce Platform",
+    "description": "A full-featured online store with product management, cart functionality, and secure checkout.",
+    "category": "web",
+    "tags": ["React", "Node.js", "MongoDB", "Stripe"],
+    "image": "/projects/ecommerce.jpg",
+    "demoLink": "https://ecommerce-demo.com",
+    "codeLink": "https://github.com/yourusername/ecommerce-platform",
+    "features": [
+      "Product catalog with filters",
+      "Shopping cart functionality",
+      "User authentication",
+      "Payment gateway integration",
+      "Admin dashboard"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Blog Platform",
+    "description": "A dynamic blogging platform with rich text editing and user comments.",
+    "category": "web",
+    "tags": ["Next.js", "MongoDB", "Tailwind CSS"],
+    "image": "/projects/blog.jpg",
+    "demoLink": "https://blog-demo.com",
+    "codeLink": "https://github.com/yourusername/blog-platform",
+    "features": [
+      "Rich text editor",
+      "Comment system",
+      "User profiles",
+      "SEO optimized",
+      "Admin panel"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Task Management App",
+    "description": "Productivity application with drag-and-drop functionality and team collaboration features.",
+    "category": "fullstack",
+    "tags": ["React.js", "Node.js", "MongoDB"],
+    "image": "/projects/taskapp.jpg",
+    "demoLink": "https://taskapp-demo.com",
+    "codeLink": "https://github.com/yourusername/task-management",
+    "features": [
+      "Drag-and-drop interface",
+      "Real-time updates",
+      "Team collaboration",
+      "Due date reminders",
+      "Progress tracking"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Portfolio Website",
+    "description": "Modern portfolio website with animations and responsive design.",
+    "category": "web",
+    "tags": ["Next.js", "Tailwind CSS", "Framer Motion"],
+    "image": "/projects/portfolio.png",
+    "demoLink": "https://portfolio-demo.com",
+    "codeLink": "https://github.com/yourusername/portfolio-website",
+    "features": [
+      "Responsive design",
+      "Dark/light mode",
+      "Project showcase",
+      "Contact form",
+      "Performance optimized"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Social Media Dashboard",
+    "description": "Analytics dashboard for tracking social media performance across platforms.",
+    "category": "web",
+    "tags": ["Next.js", "Chart.js", "MongoDB"],
+    "image": "/projects/dashboard.jpg",
+    "demoLink": "https://social-dashboard-demo.com",
+    "codeLink": "https://github.com/yourusername/social-dashboard",
+    "features": [
+      "Multi-platform integration",
+      "Real-time analytics",
+      "Content scheduling",
+      "Engagement metrics",
+      "Exportable reports"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Inventory Management System",
+    "description": "System for tracking inventory with real-time updates and reporting.",
+    "category": "fullstack",
+    "tags": ["React", "Node.js", "MongoDB"],
+    "image": "/projects/inventory.jpg",
+    "demoLink": "https://inventory-demo.com",
+    "codeLink": "https://github.com/yourusername/inventory-system",
+    "features": [
+      "Stock tracking",
+      "Order management",
+      "Reporting tools",
+      "User roles",
+      "API integration"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Learning Management System",
+    "description": "Platform for online courses with student and instructor dashboards.",
+    "category": "web",
+    "tags": ["Next.js", "MongoDB", "Tailwind CSS"],
+    "image": "/projects/lms.jpg",
+    "demoLink": "https://lms-demo.com",
+    "codeLink": "https://github.com/yourusername/lms",
+    "features": [
+      "Course creation",
+      "Student progress tracking",
+      "Quiz system",
+      "Certificate generation",
+      "Responsive design"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Chat Application",
+    "description": "Real-time chat application with group and private messaging.",
+    "category": "fullstack",
+    "tags": ["React", "Node.js", "MongoDB", "Socket.io"],
+    "image": "/projects/chat.jpg",
+    "demoLink": "https://chat-demo.com",
+    "codeLink": "https://github.com/yourusername/chat-app",
+    "features": [
+      "Real-time messaging",
+      "Group chats",
+      "User authentication",
+      "Message history",
+      "Notifications"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Event Booking Platform",
+    "description": "Platform for booking and managing events with ticket purchasing.",
+    "category": "web",
+    "tags": ["Next.js", "MongoDB", "Tailwind CSS"],
+    "image": "/projects/event.jpg",
+    "demoLink": "https://event-demo.com",
+    "codeLink": "https://github.com/yourusername/event-booking",
+    "features": [
+      "Event creation",
+      "Ticket purchasing",
+      "Calendar integration",
+      "Admin dashboard",
+      "Payment processing"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Job Board",
+    "description": "Platform for posting and applying to job listings.",
+    "category": "fullstack",
+    "tags": ["React", "Node.js", "MongoDB"],
+    "image": "/projects/jobboard.jpg",
+    "demoLink": "https://jobboard-demo.com",
+    "codeLink": "https://github.com/yourusername/job-board",
+    "features": [
+      "Job posting",
+      "Application tracking",
+      "User profiles",
+      "Search functionality",
+      "Email notifications"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Weather Dashboard",
+    "description": "Dashboard for real-time weather updates and forecasts.",
+    "category": "web",
+    "tags": ["Next.js", "Tailwind CSS", "API"],
+    "image": "/projects/weather.jpg",
+    "demoLink": "https://weather-demo.com",
+    "codeLink": "https://github.com/yourusername/weather-dashboard",
+    "features": [
+      "Real-time weather data",
+      "Forecast charts",
+      "Location search",
+      "Responsive design",
+      "API integration"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Restaurant Booking System",
+    "description": "Reservation management system for restaurants with table availability tracking.",
+    "category": "fullstack",
+    "tags": ["React", "Node.js", "MongoDB"],
+    "image": "/projects/restaurant-booking.jpg",
+    "demoLink": "https://restaurant-booking-demo.com",
+    "codeLink": "https://github.com/yourusername/restaurant-booking",
+    "features": [
+      "Table management",
+      "Online reservations",
+      "Waitlist functionality",
+      "Email notifications",
+      "Admin dashboard"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Fitness Tracker App",
+    "description": "A web-based application for tracking workouts, calories, and fitness goals with user dashboards.",
+    "category": "web",
+    "tags": ["React", "Firebase", "Tailwind CSS", "Chart.js"],
+    "image": "/projects/fitness-tracker.jpg",
+    "demoLink": "https://fitness-tracker-demo.com",
+    "codeLink": "https://github.com/yourusername/fitness-tracker",
+    "features": [
+      "Workout logging",
+      "Calorie tracking",
+      "Progress charts",
+      "User authentication",
+      "Goal setting"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Recipe Sharing Platform",
+    "description": "A platform for users to share, discover, and save recipes with a rating system.",
+    "category": "fullstack",
+    "tags": ["Next.js", "MongoDB", "Node.js", "Tailwind CSS"],
+    "image": "/projects/recipe-app.jpg",
+    "demoLink": "https://recipe-app-demo.com",
+    "codeLink": "https://github.com/yourusername/recipe-app",
+    "features": [
+      "Recipe creation",
+      "Rating and reviews",
+      "Search and filter",
+      "User profiles",
+      "Favorites list"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "CRM System",
+    "description": "Customer relationship management system for small businesses with contact and sales tracking.",
+    "category": "fullstack",
+    "tags": ["React", "Node.js", "PostgreSQL", "Express"],
+    "image": "/projects/crm-system.jpg",
+    "demoLink": "https://crm-system-demo.com",
+    "codeLink": "https://github.com/yourusername/crm-system",
+    "features": [
+      "Contact management",
+      "Sales pipeline",
+      "Task automation",
+      "Reporting dashboard",
+      "User roles"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Online Forum",
+    "description": "A community-driven platform for discussions with threaded replies and user moderation.",
+    "category": "web",
+    "tags": ["Vue.js", "Firebase", "Tailwind CSS"],
+    "image": "/projects/forum.jpg",
+    "demoLink": "https://forum-demo.com",
+    "codeLink": "https://github.com/yourusername/online-forum",
+    "features": [
+      "Threaded discussions",
+      "User moderation",
+      "Search functionality",
+      "Notifications",
+      "User profiles"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Expense Tracker",
+    "description": "A tool for tracking personal or business expenses with budget planning and reports.",
+    "category": "fullstack",
+    "tags": ["React", "Node.js", "MongoDB", "Chart.js"],
+    "image": "/projects/expense-tracker.jpg",
+    "demoLink": "https://expense-tracker-demo.com",
+    "codeLink": "https://github.com/yourusername/expense-tracker",
+    "features": [
+      "Expense categorization",
+      "Budget planning",
+      "Data export",
+      "User dashboard",
+      "Receipt scanning"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Music Streaming App",
+    "description": "A music streaming service with playlist creation and song recommendations.",
+    "category": "web",
+    "tags": ["Next.js", "Firebase", "Tailwind CSS"],
+    "image": "/projects/music-streaming.jpg",
+    "demoLink": "https://music-streaming-demo.com",
+    "codeLink": "https://github.com/yourusername/music-streaming",
+    "features": [
+      "Playlist creation",
+      "Song recommendations",
+      "Offline mode",
+      "User authentication",
+      "Social sharing"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Todo List App",
+    "description": "A simple yet powerful task management tool with due date reminders.",
+    "category": "web",
+    "tags": ["React", "Tailwind CSS", "Firebase"],
+    "image": "/projects/todo-app.jpg",
+    "demoLink": "https://todo-app-demo.com",
+    "codeLink": "https://github.com/yourusername/todo-app",
+    "features": [
+      "Task creation",
+      "Due date reminders",
+      "Priority settings",
+      "Responsive design",
+      "Data sync"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Event Planner",
+    "description": "A platform for organizing events with guest management and scheduling.",
+    "category": "fullstack",
+    "tags": ["React", "Node.js", "MongoDB", "Express"],
+    "image": "/projects/event-planner.jpg",
+    "demoLink": "https://event-planner-demo.com",
+    "codeLink": "https://github.com/yourusername/event-planner",
+    "features": [
+      "Event scheduling",
+      "Guest management",
+      "RSVP tracking",
+      "Notifications",
+      "Calendar integration"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "News Aggregator",
+    "description": "A platform to aggregate news from multiple sources with user customization.",
+    "category": "web",
+    "tags": ["Next.js", "Tailwind CSS", "API"],
+    "image": "/projects/news-aggregator.jpg",
+    "demoLink": "https://news-aggregator-demo.com",
+    "codeLink": "https://github.com/yourusername/news-aggregator",
+    "features": [
+      "News feed customization",
+      "Source filtering",
+      "Bookmarking",
+      "Responsive design",
+      "API integration"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Photo Gallery App",
+    "description": "A web app for uploading and organizing photos with sharing options.",
+    "category": "web",
+    "tags": ["React", "Firebase", "Tailwind CSS"],
+    "image": "/projects/photo-gallery.jpg",
+    "demoLink": "https://photo-gallery-demo.com",
+    "codeLink": "https://github.com/yourusername/photo-gallery",
+    "features": [
+      "Photo uploads",
+      "Album creation",
+      "Sharing options",
+      "User authentication",
+      "Search functionality"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Freelance Marketplace",
+    "description": "A platform connecting freelancers with clients for project-based work.",
+    "category": "fullstack",
+    "tags": ["React", "Node.js", "MongoDB", "Stripe"],
+    "image": "/projects/freelance-marketplace.jpg",
+    "demoLink": "https://freelance-marketplace-demo.com",
+    "codeLink": "https://github.com/yourusername/freelance-marketplace",
+    "features": [
+      "Project posting",
+      "Bid system",
+      "Payment integration",
+      "User profiles",
+      "Messaging system"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Chatbot Interface",
+    "description": "A customizable chatbot for customer support and user engagement.",
+    "category": "web",
+    "tags": ["React", "Node.js", "Dialogflow"],
+    "image": "/projects/chatbot.jpg",
+    "demoLink": "https://chatbot-demo.com",
+    "codeLink": "https://github.com/yourusername/chatbot-interface",
+    "features": [
+      "AI-powered responses",
+      "User interaction logs",
+      "Customizable flows",
+      "Integration API",
+      "Analytics dashboard"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Survey Tool",
+    "description": "A platform for creating and analyzing surveys with real-time results.",
+    "category": "fullstack",
+    "tags": ["Vue.js", "Node.js", "MongoDB"],
+    "image": "/projects/survey-tool.jpg",
+    "demoLink": "https://survey-tool-demo.com",
+    "codeLink": "https://github.com/yourusername/survey-tool",
+    "features": [
+      "Survey creation",
+      "Real-time results",
+      "Data export",
+      "User authentication",
+      "Custom templates"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Time Tracking App",
+    "description": "A tool for tracking work hours and generating productivity reports.",
+    "category": "web",
+    "tags": ["React", "Firebase", "Tailwind CSS"],
+    "image": "/projects/time-tracker.jpg",
+    "demoLink": "https://time-tracker-demo.com",
+    "codeLink": "https://github.com/yourusername/time-tracker",
+    "features": [
+      "Time logging",
+      "Productivity reports",
+      "Project categorization",
+      "User dashboard",
+      "Exportable data"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Portfolio Builder",
+    "description": "A platform for creating professional portfolios with customizable templates.",
+    "category": "web",
+    "tags": ["Next.js", "Tailwind CSS", "Firebase"],
+    "image": "/projects/portfolio-builder.jpg",
+    "demoLink": "https://portfolio-builder-demo.com",
+    "codeLink": "https://github.com/yourusername/portfolio-builder",
+    "features": [
+      "Template selection",
+      "Drag-and-drop editor",
+      "Responsive design",
+      "Export options",
+      "SEO optimization"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "E-Voting System",
+    "description": "A secure platform for conducting online elections with voter authentication.",
+    "category": "fullstack",
+    "tags": ["React", "Node.js", "MongoDB", "Express"],
+    "image": "/projects/evoting.jpg",
+    "demoLink": "https://evoting-demo.com",
+    "codeLink": "https://github.com/yourusername/evoting-system",
+    "features": [
+      "Voter authentication",
+      "Real-time results",
+      "Secure voting",
+      "Admin panel",
+      "Audit logs"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Health Monitoring App",
+    "description": "A web app for tracking health metrics like blood pressure and heart rate.",
+    "category": "web",
+    "tags": ["React", "Firebase", "Chart.js"],
+    "image": "/projects/health-monitor.jpg",
+    "demoLink": "https://health-monitor-demo.com",
+    "codeLink": "https://github.com/yourusername/health-monitor",
+    "features": [
+      "Health data tracking",
+      "Trend analysis",
+      "User dashboard",
+      "Data export",
+      "Reminders"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Crowdfunding Platform",
+    "description": "A platform for launching and supporting crowdfunding campaigns.",
+    "category": "fullstack",
+    "tags": ["Next.js", "Node.js", "MongoDB", "Stripe"],
+    "image": "/projects/crowdfunding.jpg",
+    "demoLink": "https://crowdfunding-demo.com",
+    "codeLink": "https://github.com/yourusername/crowdfunding-platform",
+    "features": [
+      "Campaign creation",
+      "Payment processing",
+      "Backer tracking",
+      "Admin dashboard",
+      "Social sharing"
+    ]
+  }
+
+]
